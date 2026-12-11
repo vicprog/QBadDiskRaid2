@@ -1,0 +1,13 @@
+[Unit]
+Description=BadDiskRaid Service - RAID for disks with bad blocks
+After=local-fs.target
+
+[Service]
+Type=simple
+ExecStart=@CMAKE_INSTALL_PREFIX@/bin/BadDiskRaidService -p 9527 -c /etc/baddiskraid.conf /mnt/raid
+ExecStop=/bin/kill -SIGTERM $MAINPID
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
