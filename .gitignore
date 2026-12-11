@@ -1,5 +1,33 @@
+# Build
+build/
+cmake-build-*/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled
+*.o
+*.so
+*.a
+*.dylib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qt
+moc_*
+ui_*
+qrc_*
+
+# Temp
+/tmp/
+*.log
 node_modules/
 .next/
 dist/
-build/
-*.log
